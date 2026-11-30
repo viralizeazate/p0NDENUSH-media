@@ -1,15 +1,9 @@
 {
   "style_version": 1,
   "timezone": "Europe/Bucharest",
-  "start": "2026-11-29",
+  "start": "2026-11-30",
   "days": 14,
   "assets": [
-    {
-      "date": "2026-11-29",
-      "pillar": "pc_optimization",
-      "feed": "instagram/autopilot/2026-11-29-feed.jpg",
-      "story": "instagram/autopilot/2026-11-29-story.jpg"
-    },
     {
       "date": "2026-11-30",
       "pillar": "competitive_setup",
@@ -87,6 +81,12 @@
       "pillar": "frametime_consistency",
       "feed": "instagram/autopilot/2026-12-12-feed.jpg",
       "story": "instagram/autopilot/2026-12-12-story.jpg"
+    },
+    {
+      "date": "2026-12-13",
+      "pillar": "testing_method",
+      "feed": "instagram/autopilot/2026-12-13-feed.jpg",
+      "story": "instagram/autopilot/2026-12-13-story.jpg"
     }
   ]
 }
