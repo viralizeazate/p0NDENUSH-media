@@ -1,15 +1,9 @@
 {
   "style_version": 1,
   "timezone": "Europe/Bucharest",
-  "start": "2026-12-08",
+  "start": "2026-12-09",
   "days": 14,
   "assets": [
-    {
-      "date": "2026-12-08",
-      "pillar": "competitive_setup",
-      "feed": "instagram/autopilot/2026-12-08-feed.jpg",
-      "story": "instagram/autopilot/2026-12-08-story.jpg"
-    },
     {
       "date": "2026-12-09",
       "pillar": "myth_busting",
@@ -87,6 +81,12 @@
       "pillar": "testing_method",
       "feed": "instagram/autopilot/2026-12-21-feed.jpg",
       "story": "instagram/autopilot/2026-12-21-story.jpg"
+    },
+    {
+      "date": "2026-12-22",
+      "pillar": "cs16_authority",
+      "feed": "instagram/autopilot/2026-12-22-feed.jpg",
+      "story": "instagram/autopilot/2026-12-22-story.jpg"
     }
   ]
 }
